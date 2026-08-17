@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* VI Design System Tokens */
+    --brand-core: #25282B;         /* Graphite: 25-30% */
+    --brand-space: #F6F4EF;        /* Warm White: 55-60% */
+    --hardware-neutral: #C8CBCB;   /* Silver: 5-8% */
+    --functional-neutral: #5E6265; /* Space Gray: 5-8% */
+    --emotional-accent: #E6DDCE;   /* Starlight: 3-5% */
+
+    --bg-editorial: #F6F4EF;
+    --text-primary: #25282B;
+    --border-editorial: #C8CBCB;
+    --muted-editorial: #5E6265;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #F6F4EF;
+    color: #25282B;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.035em;
+    color: #25282B;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F4EF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C8CBCB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #25282B;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Editorial VI aesthetic utilities */
+.editorial-border {
+  border: 1px solid #C8CBCB;
+}
+
+.editorial-divider {
+  background-color: #C8CBCB;
+}
+
+.editorial-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* VI Semantic Utility Classes */
+.bg-brand-space {
+  background-color: #F6F4EF;
+}
+
+.bg-brand-core {
+  background-color: #25282B;
+}
+
+.text-brand-core {
+  color: #25282B;
+}
+
+.text-functional {
+  color: #5E6265;
+}
+
+.border-hardware {
+  border-color: #C8CBCB;
+}
+
+.bg-accent-starlight {
+  background-color: #E6DDCE;
+}
+
+.text-accent-starlight {
+  color: #E6DDCE;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "ANYKING - Show Us Where You Unfold",
+  "description": "ANYKING global community showcase where creators and remote professionals share their multi-screen portable setups across cafes, airports, hotels, and co-working spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
